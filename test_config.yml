@@ -1,0 +1,11 @@
+database:
+  host: localhost
+  port: 5432
+  name: myapp
+services:
+  - name: web
+    port: 8080
+    replicas: 3
+  - name: api
+    port: 9000
+    replicas: 2
